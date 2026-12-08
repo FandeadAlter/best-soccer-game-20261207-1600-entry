@@ -1,0 +1,21 @@
+/* Lantern League page shell: the canvas is the whole stadium. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #07131f; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  color: #eaf6ff;
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#pitch {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0a2e1f;
+  cursor: crosshair;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback { position: absolute; left: -9999px; }
